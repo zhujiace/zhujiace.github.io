@@ -34,7 +34,11 @@
       { "label": "GitHub", "href": "https://github.com/zhujiace/" },
       { "label": "Google Scholar", "href": "https://scholar.google.com/citations?user=91nlQ9kAAAAJ" },
       { "label": "LinkedIn", "href": "https://www.linkedin.com/in/jiace-zhu-371545320/" }
-    ]
+    ],
+    "wechat": {
+      "id": "",
+      "qrSrc": ""
+    }
   },
   "about": {
     "eyebrow": "About",
