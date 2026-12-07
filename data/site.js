@@ -36,9 +36,10 @@
       { "label": "LinkedIn", "href": "https://www.linkedin.com/in/jiace-zhu-371545320/" }
     ],
     "wechat": {
-      "id": "",
-      "qrSrc": ""
-    }
+      "id": "ZJC1029570872",
+      "qrSrc": "figs/wechat-qr.png"
+    },
+    "feedbackEndpoint": ""
   },
   "about": {
     "eyebrow": "About",
