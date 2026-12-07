@@ -170,10 +170,6 @@
         width: var(--contact-qr-size);
         padding: 4px;
         border-radius: 6px;
-        flex-direction: column;
-        gap: 3px;
-        font-size: 12px;
-        line-height: 1.3;
       }
 
       .contact-qr img {
@@ -437,7 +433,7 @@
           --contact-qr-size: 102px;
         }
 
-        .site-footer { padding-bottom: 135px; }
+        .site-footer { padding-bottom: 116px; }
       }
     </style>
   </head>
@@ -475,9 +471,7 @@
           <path d="m4 7 8 6 8-6" />
         </svg>
       </a>
-      <button class="button contact-qr" id="contact-wechat" type="button" title="Show WeChat QR code" aria-label="Show WeChat QR code" hidden>
-        <span>WeChat</span>
-      </button>
+      <button class="button contact-qr" id="contact-wechat" type="button" aria-label="Show WeChat QR code" hidden></button>
     </aside>
 
     <dialog class="contact-dialog wechat-dialog" id="wechat-dialog" aria-labelledby="wechat-title">
@@ -538,7 +532,7 @@
             const thumbnail = el("img");
             thumbnail.alt = "";
             thumbnail.src = qrSrc;
-            thumbnailButton.prepend(thumbnail);
+            thumbnailButton.append(thumbnail);
             thumbnailButton.hidden = false;
           }, { once: true });
           image.addEventListener("error", () => {
