@@ -37,7 +37,7 @@
     ],
     "wechat": {
       "id": "ZJC1029570872",
-      "qrSrc": "figs/wechat-qr.png"
+      "qrSrc": "figs/wechat-qr.png?v=b2449dd"
     },
     "feedbackEndpoint": ""
   },
